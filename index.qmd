@@ -1,0 +1,8 @@
+---
+title: "Web2"
+---
+```{r}
+library(usethis)
+```
+
+Le collège Saint Antoine de Natitingou est situé au quartier KANTABORIFA? Il Il est fondé par l'ancien et député N'DAH Antoine.
